@@ -1,0 +1,13 @@
+{
+  "editor.formatOnSave": true,
+  "solidity.formatter": "forge",
+  "solidity.packageDefaultDependenciesContractsDirectory": "src",
+  "solidity.packageDefaultDependenciesDirectory": "lib",
+  "solidity.compileUsingRemoteVersion": "v0.8.0+commit.c7dfd78e",
+  "[solidity]": {
+    "editor.defaultFormatter": "JuanBlanco.solidity"
+  },
+  "solidity.remappings": [
+    "forge-std/=lib/forge-std/src/"
+  ]
+}

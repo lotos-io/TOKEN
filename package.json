@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "inject:spk": "DOTENV_PRIVATE_KEY=$(pass @local/env) dotenvx run",
+    "encrypt:env": "pnpm inject:spk -- dotenvx encrypt",
+    "decrypt:env": "pnpm inject:spk -- dotenvx decrypt",
+    "format": "forge fmt",
+    "remappings": "forge remappings > remappings.txt",
+    "compile": "rm -rf out cache && forge build"
+  }
+}
